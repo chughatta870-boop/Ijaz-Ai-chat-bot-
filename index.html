@@ -5,20 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
   <title>Ijaz Ai Chat Bot</title>
   <meta name="description" content="Ijaz Ai Chat Bot - Powered by M Ijaz GHS 124Nb">
-  <meta name="theme-color" content="#128C7E">
+  <meta name="theme-color" content="#0a4d2c">
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="#128C7E">
   
-  <!-- Google Urdu Font -->
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap" rel="stylesheet">
-  
-  <!-- CSS and PWA -->
   <link rel="stylesheet" href="style.css">
   <link rel="manifest" href="manifest.json">
   <link rel="icon" href="icon-192.png">
 </head>
 <body>
-  <!-- Watermark Background -->
   <div class="watermark">M IJAZ 123NB</div>
 
   <header>
@@ -27,27 +21,22 @@
   </header>
 
   <main id="chat-box">
-    <!-- Welcome Message -->
     <div class="welcome-msg">
-      السلام علیکم! <br> میں <b>Ijaz Ai</b> ہوں <br> مجھ سے کچھ بھی پوچھیں
+      السلام علیکم! میں Ijaz Ai ہوں <br> مجھ سے کچھ بھی پوچھیں
     </div>
-    <!-- Yahan chat messages ayen gy -->
+    <!-- Messages yahan ayen gy -->
   </main>
 
   <footer>
-    <input type="text" id="user-input" placeholder="Ijaz Ai سے کچھ پوچھیں..." autocomplete="off">
-    <button id="send-btn">➤</button>
+    <input type="text" id="user-input" placeholder="Ijaz Ai se kuch pochain..." autocomplete="off">
+    <button id="send-btn">Send ➤</button>
   </footer>
   
+  <!-- IMPORTANT: pehle config.js phir script.js -->
+  <script src="config.js"></script>
   <script src="script.js"></script>
+  
   <script>
-    // Enter key se send
-    document.getElementById('user-input').addEventListener("keypress", function(e){
-      if(e.key === "Enter"){ 
-        document.getElementById('send-btn').click(); 
-      }
-    });
-
     // PWA Service Worker Register
     if('serviceWorker' in navigator){
       window.addEventListener('load', () => {
