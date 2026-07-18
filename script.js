@@ -1,4 +1,4 @@
-const API_KEY = "PASTE_YOUR_API_KEY_HERE"; // Google AI Studio se li hui key
+const API_KEY = "AQ.Ab8RN6IVq0ggzrfpunNx-ENLwSzWNCv8J9yU28JHrS4TCrircQ"; // Google AI Studio se li hui key
 const chatBox = document.getElementById('chat-box');
 const sendBtn = document.getElementById('send-btn');
 const userInput = document.getElementById('user-input');
