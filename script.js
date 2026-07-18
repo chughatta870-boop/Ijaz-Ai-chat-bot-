@@ -1,4 +1,4 @@
-const API_KEY = "AQ.Ab8RN6IVq0ggzrfpunNx-ENLwSzWNCv8J9yU28JHrS4TCrircQ"; // Google AI Studio se li hui key
+const API_KEY = "PASTE_YOUR_API_KEY_HERE"; // Nayi key yahan lagana
 const chatBox = document.getElementById('chat-box');
 const sendBtn = document.getElementById('send-btn');
 const userInput = document.getElementById('user-input');
@@ -37,7 +37,6 @@ async function sendMessage() {
 }
 
 async function getGeminiAnswer(prompt) {
-  // 3 Backup Models
   const models = ["gemini-1.5-flash", "gemini-1.5-pro", "gemini-pro"];
 
   for(let model of models){
@@ -82,7 +81,7 @@ function addMessage(text, sender) {
   const msgId = 'msg-' + Date.now();
   div.id = msgId;
   div.className = `message ${sender}`;
-  div.innerHTML = formatText(text); // innerHTML for formatting
+  div.innerHTML = formatText(text);
   chatBox.appendChild(div);
   chatBox.scrollTop = chatBox.scrollHeight;
   return msgId;
@@ -91,6 +90,6 @@ function addMessage(text, sender) {
 // **bold** aur \n ko theek karne ke liye
 function formatText(text){
   return text
-   .replace(/\*\*(.*?)\*\*/g, '<b>$1</b>') // **bold**
-   .replace(/\n/g, '<br>'); // new line
-}
+  .replace(/\*\*(.*?)\*\*/g, '<b>$1</b>') // **bold**
+  .replace(/\n/g, '<br>'); // new line
+  }
