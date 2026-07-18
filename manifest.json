@@ -1,0 +1,26 @@
+{
+  "name": "Ijaz Ai Chat Bot",
+  "short_name": "IjazAi",
+  "description": "Ijaz Ai Chat Bot - Powered by M Ijaz GHS 124Nb",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#128C7E",
+  "theme_color": "#128C7E",
+  "lang": "ur",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
